@@ -1,5 +1,5 @@
-## Stakeholders
-[Listado SH](stakeholders)
+## Stakeholders del Proyecto
+[Stakeholders](stakeholders)
 
 -------------------
 
