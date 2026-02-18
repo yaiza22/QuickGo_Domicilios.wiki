@@ -12,4 +12,7 @@
 | [HU010](HU010) | Consulta de estado de pedido | Como usuario, quiero consultar el estado del pedido en cualquier momento, para reducir la ansiedad sobre su ubicación. | Camilo |
 | [HU011](HU011) | Calificar después de entrega | Como usuario, quiero calificar al comercio y al repartidor una vez entregado el pedido, para proporcionar feedback. | Camilo |
 | [HU012](HU012) | Restringir horario de pedidos | Como sistema (impulsado por la empresa), quiero restringir pedidos al horario definido por cada comercio, para asegurar viabilidad operativa. | Camilo |
-| [HU013](HU013) | Consulta de estado de pedido | Como usuario, quiero consultar el estado del pedido en cualquier momento, para reducir la ansiedad sobre su ubicación. | Yaiza |
+| [HU013](HU013) | Como sistema (impulsado por la empresa), quiero limitar a un pedido activo por repartidor, para evitar sobrecargas. | Yaiza |
+| [HU014](HU014) | Proteger información y cumplimiento normativo | Como empresa, quiero proteger la información de usuarios y cumplir con normativas de pagos electrónicos, para mantener la confianza y legalidad. | Yaiza |
+| [HU015](HU015) | Soporte de concurrencia y rendimiento | Como empresa, quiero que el sistema soporte al menos 5000 usuarios concurrentes con consultas en menos de 2 segundos, para manejar horas pico eficientemente. | Camilo |
+| [HU016](HU016) | Consulta de estado de pedido | Como usuario, quiero consultar el estado del pedido en cualquier momento, para reducir la ansiedad sobre su ubicación. | Yaiza |
